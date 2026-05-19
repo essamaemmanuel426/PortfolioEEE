@@ -99,7 +99,17 @@ namespace PortfolioEEE.Areas.Identity.Pages.Account
             public string ConfirmPassword { get; set; }
         }
 
+        public IActionResult OnGet(string returnUrl = null)
+        {
+            return NotFound();
+        }
 
+        public IActionResult OnPost(string returnUrl = null)
+        {
+            return NotFound();
+        }
+
+        /*
         public async Task OnGetAsync(string returnUrl = null)
         {
             ReturnUrl = returnUrl;
@@ -152,7 +162,7 @@ namespace PortfolioEEE.Areas.Identity.Pages.Account
 
             // If we got this far, something failed, redisplay form
             return Page();
-        }
+        }*/
 
         private IdentityUser CreateUser()
         {
