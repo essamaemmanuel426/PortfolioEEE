@@ -1,0 +1,649 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\portfolioeee.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\portfolioeee.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\shared\\error404.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\shared\\error404.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\blog\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\blog\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\admin\\editpost.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\admin\\editpost.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\admin\\createpost.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\admin\\createpost.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\admin\\blog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\admin\\blog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Data\\Migrations\\20260519150925_IdentityScaffold.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PortfolioEEE\\Data\\Migrations\\20260519150925_IdentityScaffold.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\admin\\messages.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\admin\\messages.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\admin\\editexperience.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\admin\\editexperience.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\admin\\createexperience.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\admin\\createexperience.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\admin\\experiences.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\admin\\experiences.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\admin\\editproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\admin\\editproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\admin\\createproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\admin\\createproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\admin\\projects.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\admin\\projects.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\admin\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\admin\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\models\\siteprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\models\\siteprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\models\\contactmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\models\\contactmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\models\\experience.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\models\\experience.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\models\\blogpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\models\\blogpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|c:\\users\\ledou\\onedrive\\bureau\\professionnel\\programme .net\\asp.net core\\portfolioeee\\portfolioeee\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8542FC-D37F-4121-99AA-5CC9683F6316}|PortfolioEEE\\PortfolioEEE.csproj|solutionrelative:portfolioeee\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Production.json",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\appsettings.Production.json",
+              "RelativeDocumentMoniker": "PortfolioEEE\\appsettings.Production.json",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\appsettings.Production.json",
+              "RelativeToolTip": "PortfolioEEE\\appsettings.Production.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-19T17:48:32.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260519150925_IdentityScaffold.cs",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Data\\Migrations\\20260519150925_IdentityScaffold.cs",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Data\\Migrations\\20260519150925_IdentityScaffold.cs",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Data\\Migrations\\20260519150925_IdentityScaffold.cs",
+              "RelativeToolTip": "PortfolioEEE\\Data\\Migrations\\20260519150925_IdentityScaffold.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T15:09:25.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "PortfolioEEE\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAPYAAAAAAAAAAAA2wA8BAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:51:34.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAACjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T14:42:42.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PortfolioEEE\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowFIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:39:43.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T14:32:12.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "PortfolioEEE\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "PortfolioEEE\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAADkAAAAAAAAAAAAIwGQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-19T14:34:46.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Program.cs",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Program.cs",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Program.cs*",
+              "RelativeToolTip": "PortfolioEEE\\Program.cs*",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwCwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:24:24.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\appsettings.json",
+              "RelativeDocumentMoniker": "PortfolioEEE\\appsettings.json",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\appsettings.json",
+              "RelativeToolTip": "PortfolioEEE\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-19T14:14:34.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T15:20:03.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "PortfolioEEE\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "PortfolioEEE\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAOoFAAAAAAAAAAAuwA4GAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-19T14:34:14.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PortfolioEEE",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\PortfolioEEE.csproj",
+              "RelativeDocumentMoniker": "PortfolioEEE\\PortfolioEEE.csproj",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\PortfolioEEE.csproj*",
+              "RelativeToolTip": "PortfolioEEE\\PortfolioEEE.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-19T15:05:57.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T15:13:45.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Error404.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Shared\\Error404.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Shared\\Error404.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Shared\\Error404.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Shared\\Error404.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T17:17:23.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwC0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T15:23:34.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Blog.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\Blog.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Admin\\Blog.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\Blog.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Admin\\Blog.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAIwGgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T15:48:32.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Blog\\Details.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Blog\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Blog\\Details.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Blog\\Details.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwCgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T15:52:58.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreatePost.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\CreatePost.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Admin\\CreatePost.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\CreatePost.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Admin\\CreatePost.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwEoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T15:48:59.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EditPost.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\EditPost.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Admin\\EditPost.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\EditPost.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Admin\\EditPost.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAIwFoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T15:49:27.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BlogController.cs",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Controllers\\BlogController.cs",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Controllers\\BlogController.cs",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Controllers\\BlogController.cs",
+              "RelativeToolTip": "PortfolioEEE\\Controllers\\BlogController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T15:50:03.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Blog\\Index.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Blog\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Blog\\Index.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Blog\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T15:52:31.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "PortfolioEEE\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "PortfolioEEE\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-05-19T15:08:16.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Messages.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\Messages.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Admin\\Messages.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\Messages.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Admin\\Messages.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwEUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T15:01:18.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EditExperience.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\EditExperience.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Admin\\EditExperience.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\EditExperience.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Admin\\EditExperience.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwDwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T15:00:54.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CreateExperience.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\CreateExperience.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Admin\\CreateExperience.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\CreateExperience.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Admin\\CreateExperience.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwD8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T15:00:28.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Experiences.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\Experiences.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Admin\\Experiences.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\Experiences.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Admin\\Experiences.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAIwFMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T14:59:41.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EditProject.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\EditProject.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Admin\\EditProject.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\EditProject.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Admin\\EditProject.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwEUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T14:59:10.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CreateProject.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\CreateProject.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Admin\\CreateProject.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\CreateProject.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Admin\\CreateProject.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwEEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T14:58:45.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Projects.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\Projects.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Admin\\Projects.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\Projects.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Admin\\Projects.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAIwFwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T14:58:19.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\Profile.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Admin\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\Profile.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Admin\\Profile.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAIwGoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T14:57:50.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "PortfolioEEE\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAIwGUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T14:52:53.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "PortfolioEEE\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:20:30.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SiteProfile.cs",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Models\\SiteProfile.cs",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Models\\SiteProfile.cs",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Models\\SiteProfile.cs",
+              "RelativeToolTip": "PortfolioEEE\\Models\\SiteProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:20:07.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ContactMessage.cs",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Models\\ContactMessage.cs",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Models\\ContactMessage.cs",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Models\\ContactMessage.cs",
+              "RelativeToolTip": "PortfolioEEE\\Models\\ContactMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:19:38.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Experience.cs",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Models\\Experience.cs",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Models\\Experience.cs",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Models\\Experience.cs",
+              "RelativeToolTip": "PortfolioEEE\\Models\\Experience.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:19:08.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BlogPost.cs",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Models\\BlogPost.cs",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Models\\BlogPost.cs",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Models\\BlogPost.cs",
+              "RelativeToolTip": "PortfolioEEE\\Models\\BlogPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:18:27.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "PortfolioEEE\\Models\\Project.cs",
+              "ToolTip": "C:\\Users\\ledou\\OneDrive\\Bureau\\PROFESSIONNEL\\PROGRAMME .NET\\ASP.NET CORE\\PortfolioEEE\\PortfolioEEE\\Models\\Project.cs",
+              "RelativeToolTip": "PortfolioEEE\\Models\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T14:17:44.431Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

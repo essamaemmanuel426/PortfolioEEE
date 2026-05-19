@@ -1,0 +1,107 @@
+﻿@model PortfolioEEE.Models.SiteProfile
+@{
+    ViewData["Title"] = "Mon profil";
+}
+
+<div class="admin-wrap">
+    <div class="admin-header">
+        <div>
+            <div class="section-tag">Admin — Profil</div>
+            <h1 class="admin-title">Mon profil</h1>
+        </div>
+        <a asp-action="Dashboard" class="btn-outline">← Dashboard</a>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert-success">✓ @TempData["Success"]</div>
+    }
+
+    <form asp-action="Profile" method="post" enctype="multipart/form-data">
+        @Html.AntiForgeryToken()
+        <input type="hidden" asp-for="Id" />
+
+        <div class="admin-form-grid">
+
+            <!-- Colonne infos -->
+            <div class="admin-form-col">
+                <div class="card-dark" style="padding:1.5rem">
+                    <h2 class="admin-section-title">Informations générales</h2>
+
+                    <div class="form-group">
+                        <label class="form-label">NOM COMPLET</label>
+                        <input asp-for="FullName" class="form-input" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">TITRE / POSTE</label>
+                        <input asp-for="Title" class="form-input" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">BIO</label>
+                        <textarea asp-for="Bio" class="form-input form-textarea"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">EMAIL</label>
+                        <input asp-for="Email" class="form-input" type="email" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">LOCALISATION</label>
+                        <input asp-for="Location" class="form-input" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">GITHUB URL</label>
+                        <input asp-for="GitHubUrl" class="form-input" placeholder="https://github.com/..." />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">LINKEDIN URL</label>
+                        <input asp-for="LinkedInUrl" class="form-input" placeholder="https://linkedin.com/in/..." />
+                    </div>
+                </div>
+            </div>
+
+            <!-- Colonne photos -->
+            <div class="admin-form-col">
+                <div class="card-dark" style="padding:1.5rem">
+                    <h2 class="admin-section-title">Photos du site</h2>
+
+                    <!-- Photo de profil -->
+                    <div class="form-group">
+                        <label class="form-label">PHOTO DE PROFIL (Hero)</label>
+                        @if (!string.IsNullOrEmpty(Model?.ProfilePhotoPath))
+                        {
+                            <img src="@Model.ProfilePhotoPath" class="admin-photo-preview" alt="Photo profil" />
+                        }
+                        <input type="file" name="profilePhoto" class="form-input-file" accept="image/*" />
+                        <span class="form-hint">Recommandé : 600×800px · JPG/PNG/WEBP</span>
+                    </div>
+
+                    <!-- Photo À propos -->
+                    <div class="form-group">
+                        <label class="form-label">PHOTO "À PROPOS"</label>
+                        @if (!string.IsNullOrEmpty(Model?.AboutPhotoPath))
+                        {
+                            <img src="@Model.AboutPhotoPath" class="admin-photo-preview" alt="Photo à propos" />
+                        }
+                        <input type="file" name="aboutPhoto" class="form-input-file" accept="image/*" />
+                        <span class="form-hint">Recommandé : 600×800px · JPG/PNG/WEBP</span>
+                    </div>
+
+                    <!-- Image de fond Hero -->
+                    <div class="form-group">
+                        <label class="form-label">IMAGE DE FOND HERO</label>
+                        @if (!string.IsNullOrEmpty(Model?.HeroBackgroundPath))
+                        {
+                            <img src="@Model.HeroBackgroundPath" class="admin-photo-preview wide" alt="Hero background" />
+                        }
+                        <input type="file" name="heroBackground" class="form-input-file" accept="image/*" />
+                        <span class="form-hint">Recommandé : 1920×1080px · JPG/PNG/WEBP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top:1.5rem">
+            <button type="submit" class="btn-primary">Enregistrer les modifications →</button>
+        </div>
+    </form>
+</div>

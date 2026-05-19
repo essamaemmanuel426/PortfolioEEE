@@ -1,0 +1,70 @@
+﻿@model List<PortfolioEEE.Models.ContactMessage>
+@{
+    ViewData["Title"] = "Messages";
+}
+
+<div class="admin-wrap">
+    <div class="admin-header">
+        <div>
+            <div class="section-tag">Admin — Messages</div>
+            <h1 class="admin-title">Messages reçus</h1>
+        </div>
+        <a asp-action="Dashboard" class="btn-outline">← Dashboard</a>
+    </div>
+
+    @if (Model.Any())
+    {
+        <div class="admin-messages" style="gap:1rem;display:flex;flex-direction:column">
+            @foreach (var msg in Model)
+            {
+                <div class="card-dark admin-message @(!msg.IsRead ? "unread" : "")"
+                     style="padding:1.5rem">
+                    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:.75rem">
+                        <div>
+                            <strong style="font-size:1rem">@msg.FullName</strong>
+                            <span style="font-size:12px;color:var(--muted);margin-left:.75rem">@msg.Email</span>
+                            @if (!msg.IsRead)
+                            {
+                                <span class="unread-badge" style="margin-left:.5rem">Nouveau</span>
+                            }
+                        </div>
+                        <span style="font-family:var(--font-mono);font-size:11px;color:var(--muted)">
+                            @msg.SentAt.ToString("dd/MM/yyyy à HH:mm")
+                        </span>
+                    </div>
+                    <div style="font-weight:700;margin-bottom:.5rem">@msg.Subject</div>
+                    <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-bottom:1rem">
+                        @msg.Message
+                    </p>
+                    <div style="display:flex;gap:.75rem">
+                        <a href="mailto:@msg.Email?subject=Re: @msg.Subject" class="btn-primary"
+                           style="font-size:13px;padding:.5rem 1.25rem">
+                            Répondre par email
+                        </a>
+                        @if (!msg.IsRead)
+                        {
+                            <form asp-action="MarkRead" method="post" style="display:inline">
+                                @Html.AntiForgeryToken()
+                                <input type="hidden" name="id" value="@msg.Id" />
+                                <button type="submit" class="btn-outline"
+                                        style="font-size:13px;padding:.5rem 1.25rem">
+                                    Marquer comme lu
+                                </button>
+                            </form>
+                        }
+                        <form asp-action="DeleteMessage" method="post"
+                              onsubmit="return confirm('Supprimer ce message ?')" style="display:inline">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="id" value="@msg.Id" />
+                            <button type="submit" class="btn-sm danger">Supprimer</button>
+                        </form>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="empty-state">Aucun message reçu pour l'instant.</div>
+    }
+</div>

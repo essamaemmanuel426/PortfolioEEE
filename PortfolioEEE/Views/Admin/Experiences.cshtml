@@ -1,0 +1,84 @@
+﻿@model List<PortfolioEEE.Models.Experience>
+@{
+    ViewData["Title"] = "Expériences";
+}
+
+<div class="admin-wrap">
+    <div class="admin-header">
+        <div>
+            <div class="section-tag">Admin — Expériences</div>
+            <h1 class="admin-title">Mon parcours</h1>
+        </div>
+        <div style="display:flex;gap:1rem">
+            <a asp-action="CreateExperience" class="btn-primary">+ Ajouter</a>
+            <a asp-action="Dashboard" class="btn-outline">← Dashboard</a>
+        </div>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert-success">✓ @TempData["Success"]</div>
+    }
+
+    @if (Model.Any())
+    {
+        <div class="admin-table-wrap card-dark">
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Ordre</th>
+                        <th>Poste</th>
+                        <th>Entreprise</th>
+                        <th>Période</th>
+                        <th>Actuel</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var e in Model)
+                    {
+                        <tr>
+                            <td>@e.Order</td>
+                            <td><strong>@e.Title</strong></td>
+                            <td>@e.Company</td>
+                            <td style="font-family:var(--font-mono);font-size:12px">
+                                @e.StartDate.Year — @(e.IsCurrent ? "Présent" : e.EndDate?.Year.ToString())
+                            </td>
+                            <td>
+                                @if (e.IsCurrent)
+                                {
+                                    <span class="badge-yes">✓ Oui</span>
+                                }
+                                else
+                                {
+
+                                    <span class="badge-no">Non</span>
+                                }
+                            </td>
+                            <td>
+                                <div style="display:flex;gap:.5rem">
+                                    <a asp-action="EditExperience" asp-route-id="@e.Id" class="btn-sm">Modifier</a>
+                                    <form asp-action="DeleteExperience" method="post"
+                                          onsubmit="return confirm('Supprimer ?')">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="id" value="@e.Id" />
+                                        <button type="submit" class="btn-sm danger">Supprimer</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <div class="empty-state">
+            <p>Aucune expérience ajoutée.</p>
+            <a asp-action="CreateExperience" class="btn-primary" style="margin-top:1rem;display:inline-block">
+                Ajouter une expérience
+            </a>
+        </div>
+    }
+</div>

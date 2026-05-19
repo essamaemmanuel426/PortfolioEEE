@@ -1,0 +1,33 @@
+﻿@{
+    ViewData["Title"] = "Page introuvable";
+    Layout = "/Views/Shared/_Layout.cshtml";
+}
+
+<div style="min-height:80vh;display:flex;flex-direction:column;align-items:center;
+            justify-content:center;text-align:center;padding:4rem 2rem">
+
+    <div class="error-404-num">404</div>
+
+    <div class="section-tag" style="justify-content:center;margin-bottom:1rem">
+        Page introuvable
+    </div>
+
+    <h1 style="font-size:2rem;font-weight:800;letter-spacing:-1px;margin-bottom:1rem">
+        Cette page n'existe <span style="color:var(--accent)">pas</span>
+    </h1>
+
+    <p style="color:var(--muted);font-size:1rem;max-width:400px;
+              line-height:1.8;margin-bottom:2.5rem">
+        La page que vous cherchez a peut-être été déplacée, supprimée ou n'a jamais existé.
+    </p>
+
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center">
+        <a href="/" class="btn-primary">← Retour à l'accueil</a>
+        <a href="/#contact" class="btn-outline">Me contacter</a>
+    </div>
+
+    <div style="margin-top:4rem;font-family:var(--font-mono);font-size:11px;
+                color:var(--border);letter-spacing:2px">
+        ERROR_CODE: 404 · PAGE_NOT_FOUND
+    </div>
+</div>

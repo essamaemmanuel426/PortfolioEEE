@@ -1,0 +1,102 @@
+﻿@{
+    ViewData["Title"] = "Dashboard Admin";
+}
+
+<div class="admin-wrap">
+
+    <div class="admin-header">
+        <div>
+            <div class="section-tag">Espace Admin</div>
+            <h1 class="admin-title">Dashboard</h1>
+        </div>
+        <a asp-controller="Home" asp-action="Index" class="btn-outline" target="_blank">
+            Voir le site →
+        </a>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert-success">✓ @TempData["Success"]</div>
+    }
+
+    <!-- Stats rapides -->
+    <div class="admin-stats">
+        <div class="admin-stat-card">
+            <span class="admin-stat-num">@ViewBag.ProjectCount</span>
+            <span class="admin-stat-label">Projets</span>
+            <a asp-action="Projects" class="admin-stat-link">Gérer →</a>
+        </div>
+        <div class="admin-stat-card">
+            <span class="admin-stat-num">@ViewBag.BlogCount</span>
+            <span class="admin-stat-label">Articles</span>
+            <a asp-action="Blog" class="admin-stat-link">Gérer →</a>
+        </div>
+        <div class="admin-stat-card highlight">
+            <span class="admin-stat-num">@ViewBag.MessageCount</span>
+            <span class="admin-stat-label">Messages non lus</span>
+            <a asp-action="Messages" class="admin-stat-link">Voir →</a>
+        </div>
+        <div class="admin-stat-card">
+            <span class="admin-stat-num">@ViewBag.ExperienceCount</span>
+            <span class="admin-stat-label">Expériences</span>
+            <a asp-action="Experiences" class="admin-stat-link">Gérer →</a>
+        </div>
+    </div>
+
+    <!-- Navigation admin -->
+    <div class="admin-nav-grid">
+        <a asp-action="Profile" class="admin-nav-card">
+            <span class="admin-nav-icon">👤</span>
+            <span class="admin-nav-title">Mon profil</span>
+            <span class="admin-nav-desc">Nom, bio, photos, CV</span>
+        </a>
+        <a asp-action="Projects" class="admin-nav-card">
+            <span class="admin-nav-icon">🗂</span>
+            <span class="admin-nav-title">Projets</span>
+            <span class="admin-nav-desc">Ajouter, modifier, supprimer</span>
+        </a>
+        <a asp-action="Experiences" class="admin-nav-card">
+            <span class="admin-nav-icon">📋</span>
+            <span class="admin-nav-title">Expériences</span>
+            <span class="admin-nav-desc">Parcours professionnel</span>
+        </a>
+        <a asp-action="Blog" class="admin-nav-card">
+            <span class="admin-nav-icon">✍</span>
+            <span class="admin-nav-title">Blog</span>
+            <span class="admin-nav-desc">Rédiger des articles</span>
+        </a>
+        <a asp-action="Messages" class="admin-nav-card">
+            <span class="admin-nav-icon">✉</span>
+            <span class="admin-nav-title">Messages</span>
+            <span class="admin-nav-desc">Contacts reçus</span>
+        </a>
+    </div>
+
+    <!-- Derniers messages -->
+    @if (ViewBag.Messages is List<PortfolioEEE.Models.ContactMessage> messages && messages.Any())
+    {
+        <div class="admin-section">
+            <h2 class="admin-section-title">Derniers messages reçus</h2>
+            <div class="admin-messages">
+                @foreach (var msg in messages)
+                {
+                    <div class="admin-message @(!msg.IsRead ? "unread" : "")">
+                        <div class="admin-message-top">
+                            <strong>@msg.FullName</strong>
+                            <span class="admin-message-date">@msg.SentAt.ToString("dd/MM/yyyy HH:mm")</span>
+                            @if (!msg.IsRead)
+                            {
+                                <span class="unread-badge">Nouveau</span>
+                            }
+                        </div>
+                        <div class="admin-message-subject">@msg.Subject</div>
+                        <div class="admin-message-preview">@msg.Email</div>
+                    </div>
+                }
+            </div>
+            <a asp-action="Messages" class="btn-outline" style="margin-top:1rem;display:inline-block">
+                Voir tous les messages
+            </a>
+        </div>
+    }
+</div>

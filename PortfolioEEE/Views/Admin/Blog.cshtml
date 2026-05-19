@@ -1,0 +1,105 @@
+﻿@model List<PortfolioEEE.Models.BlogPost>
+@{
+    ViewData["Title"] = "Blog";
+}
+
+<div class="admin-wrap">
+    <div class="admin-header">
+        <div>
+            <div class="section-tag">Admin — Blog</div>
+            <h1 class="admin-title">Articles du blog</h1>
+        </div>
+        <div style="display:flex;gap:1rem">
+            <a asp-action="CreatePost" class="btn-primary">+ Nouvel article</a>
+            <a asp-action="Dashboard" class="btn-outline">← Dashboard</a>
+        </div>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert-success">✓ @TempData["Success"]</div>
+    }
+
+    @if (Model.Any())
+    {
+        <div class="admin-table-wrap card-dark">
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Couverture</th>
+                        <th>Titre</th>
+                        <th>Catégorie</th>
+                        <th>Date</th>
+                        <th>Statut</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var p in Model)
+                    {
+                        <tr>
+                            <td>
+                                @if (!string.IsNullOrEmpty(p.CoverImagePath))
+                                {
+                                    <img src="@p.CoverImagePath" class="admin-thumb" alt="@p.Title" />
+                                }
+                                else
+                                {
+                                    <div class="admin-thumb-empty">✍</div>
+                                }
+                            </td>
+                            <td>
+                                <strong>@p.Title</strong>
+                                @if (!string.IsNullOrEmpty(p.Excerpt))
+                                {
+                                    <div class="admin-sub">
+                                        @p.Excerpt.Substring(0, Math.Min(60, p.Excerpt.Length))…
+                                    </div>
+                                }
+                            </td>
+                            <td>
+                                @if (!string.IsNullOrEmpty(p.Category))
+                                {
+                                    <span class="blog-cat">@p.Category</span>
+                                }
+                            </td>
+                            <td style="font-family:var(--font-mono);font-size:11px;color:var(--muted)">
+                                @p.PublishedAt.ToString("dd/MM/yyyy")
+                            </td>
+                            <td>
+                                @if (p.IsPublished)
+                                {
+                                    <span class="badge-yes">✓ Publié</span>
+                                }
+                                else
+                                {
+                                    <span class="badge-no">Brouillon</span>
+                                }
+                            </td>
+                            <td>
+                                <div style="display:flex;gap:.5rem">
+                                    <a asp-action="EditPost" asp-route-id="@p.Id" class="btn-sm">Modifier</a>
+                                    <form asp-action="DeletePost" method="post"
+                                          onsubmit="return confirm('Supprimer cet article ?')">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="id" value="@p.Id" />
+                                        <button type="submit" class="btn-sm danger">Supprimer</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <div class="empty-state">
+            <p>Aucun article pour l'instant.</p>
+            <a asp-action="CreatePost" class="btn-primary" style="margin-top:1rem;display:inline-block">
+                Rédiger mon premier article
+            </a>
+        </div>
+    }
+</div>

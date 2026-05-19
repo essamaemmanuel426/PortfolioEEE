@@ -1,0 +1,11 @@
+﻿bin/
+obj/
+*.user
+.vs/
+appsettings.Production.json
+wwwroot/images/profile/
+wwwroot/images/about/
+wwwroot/images/hero/
+wwwroot/images/projects/
+wwwroot/images/blog/
+*.db.vs/ 

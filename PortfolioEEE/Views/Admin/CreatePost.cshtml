@@ -1,0 +1,75 @@
+﻿@model PortfolioEEE.Models.BlogPost
+@{
+    ViewData["Title"] = "Nouvel article";
+}
+
+<div class="admin-wrap">
+    <div class="admin-header">
+        <div>
+            <div class="section-tag">Admin — Blog</div>
+            <h1 class="admin-title">Nouvel article</h1>
+        </div>
+        <a asp-action="Blog" class="btn-outline">← Retour</a>
+    </div>
+
+    <form asp-action="CreatePost" method="post" enctype="multipart/form-data">
+        @Html.AntiForgeryToken()
+        <div class="admin-form-grid">
+            <div class="admin-form-col">
+                <div class="card-dark" style="padding:1.5rem">
+                    <div class="form-group">
+                        <label class="form-label">TITRE DE L'ARTICLE *</label>
+                        <input asp-for="Title" class="form-input" required
+                               placeholder="Ex: Comment construire une API REST avec .NET 8" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">EXTRAIT (résumé court)</label>
+                        <textarea asp-for="Excerpt" class="form-input form-textarea"
+                                  style="min-height:80px"
+                                  placeholder="Résumé affiché sur la page d'accueil et la liste des articles..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">CONTENU COMPLET *</label>
+                        <textarea asp-for="Content" class="form-input form-textarea"
+                                  style="min-height:300px"
+                                  placeholder="Rédigez votre article ici... (HTML supporté)" required></textarea>
+                        <span class="form-hint">Vous pouvez utiliser du HTML pour formater votre contenu</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-form-col">
+                <div class="card-dark" style="padding:1.5rem">
+                    <div class="form-group">
+                        <label class="form-label">CATÉGORIE</label>
+                        <input asp-for="Category" class="form-input"
+                               placeholder="Ex: ASP.NET Core, Docker, Azure..." />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">IMAGE DE COUVERTURE</label>
+                        <input type="file" name="cover" class="form-input-file" accept="image/*" />
+                        <span class="form-hint">Recommandé : 800×450px · JPG/PNG/WEBP</span>
+                    </div>
+                    <div class="form-group" style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid var(--border)">
+                        <div style="display:flex;align-items:center;gap:.75rem">
+                            <input asp-for="IsPublished" type="checkbox" id="published"
+                                   style="width:18px;height:18px;accent-color:var(--accent)" />
+                            <label for="published"
+                                   style="font-size:14px;color:var(--text);cursor:pointer;margin:0">
+                                Publier immédiatement
+                            </label>
+                        </div>
+                        <span class="form-hint" style="margin-top:.5rem">
+                            Non coché = sauvegardé en brouillon
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top:1.5rem;display:flex;gap:1rem">
+            <button type="submit" class="btn-primary">Publier l'article →</button>
+            <a asp-action="Blog" class="btn-outline">Annuler</a>
+        </div>
+    </form>
+</div>

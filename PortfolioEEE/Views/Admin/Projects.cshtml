@@ -1,0 +1,93 @@
+﻿@model List<PortfolioEEE.Models.Project>
+@{
+    ViewData["Title"] = "Projets";
+}
+
+<div class="admin-wrap">
+    <div class="admin-header">
+        <div>
+            <div class="section-tag">Admin — Projets</div>
+            <h1 class="admin-title">Mes projets</h1>
+        </div>
+        <div style="display:flex;gap:1rem">
+            <a asp-action="CreateProject" class="btn-primary">+ Nouveau projet</a>
+            <a asp-action="Dashboard" class="btn-outline">← Dashboard</a>
+        </div>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert-success">✓ @TempData["Success"]</div>
+    }
+
+    @if (Model.Any())
+    {
+        <div class="admin-table-wrap card-dark">
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Ordre</th>
+                        <th>Image</th>
+                        <th>Titre</th>
+                        <th>Technologies</th>
+                        <th>Mis en avant</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var p in Model)
+                    {
+                        <tr>
+                            <td><span class="admin-order">@p.Order</span></td>
+                            <td>
+                                @if (!string.IsNullOrEmpty(p.ImagePath))
+                                {
+                                    <img src="@p.ImagePath" class="admin-thumb" alt="@p.Title" />
+                                }
+                                else
+                                {
+                                    <div class="admin-thumb-empty">📷</div>
+                                }
+                            </td>
+                            <td>
+                                <strong>@p.Title</strong>
+                                <div class="admin-sub">@p.Description.Substring(0, Math.Min(60, p.Description.Length))…</div>
+                            </td>
+                            <td><span class="tech-tag" style="font-size:10px">@p.Technologies</span></td>
+                            <td>
+                                @if (p.IsFeatured)
+                                {
+                                    <span class="badge-yes">✓ Oui</span>
+                                }
+                                else
+                                {
+                                    <span class="badge-no">Non</span>
+                                }
+                            </td>
+                            <td>
+                                <div style="display:flex;gap:.5rem">
+                                    <a asp-action="EditProject" asp-route-id="@p.Id" class="btn-sm">Modifier</a>
+                                    <form asp-action="DeleteProject" method="post" style="display:inline"
+                                          onsubmit="return confirm('Supprimer ce projet ?')">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="id" value="@p.Id" />
+                                        <button type="submit" class="btn-sm danger">Supprimer</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <div class="empty-state">
+            <p>Aucun projet pour l'instant.</p>
+            <a asp-action="CreateProject" class="btn-primary" style="margin-top:1rem;display:inline-block">
+                Ajouter mon premier projet
+            </a>
+        </div>
+    }
+</div>

@@ -1,0 +1,61 @@
+﻿@model PortfolioEEE.Models.Experience
+@{
+    ViewData["Title"] = "Modifier l'expérience";
+}
+
+<div class="admin-wrap">
+    <div class="admin-header">
+        <div>
+            <div class="section-tag">Admin — Expériences</div>
+            <h1 class="admin-title">Modifier : @Model.Title</h1>
+        </div>
+        <a asp-action="Experiences" class="btn-outline">← Retour</a>
+    </div>
+
+    <form asp-action="EditExperience" method="post">
+        @Html.AntiForgeryToken()
+        <input type="hidden" asp-for="Id" />
+        <div class="card-dark" style="padding:1.5rem;max-width:700px">
+            <div class="form-group">
+                <label class="form-label">INTITULÉ DU POSTE *</label>
+                <input asp-for="Title" class="form-input" required />
+            </div>
+            <div class="form-group">
+                <label class="form-label">ENTREPRISE *</label>
+                <input asp-for="Company" class="form-input" required />
+            </div>
+            <div class="form-group">
+                <label class="form-label">LOCALISATION</label>
+                <input asp-for="Location" class="form-input" />
+            </div>
+            <div class="form-group">
+                <label class="form-label">DESCRIPTION</label>
+                <textarea asp-for="Description" class="form-input form-textarea"></textarea>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+                <div class="form-group">
+                    <label class="form-label">DATE DE DÉBUT</label>
+                    <input asp-for="StartDate" class="form-input" type="date" />
+                </div>
+                <div class="form-group">
+                    <label class="form-label">DATE DE FIN</label>
+                    <input asp-for="EndDate" class="form-input" type="date" />
+                </div>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:center">
+                <div class="form-group">
+                    <label class="form-label">ORDRE</label>
+                    <input asp-for="Order" class="form-input" type="number" />
+                </div>
+                <div class="form-group" style="display:flex;align-items:center;gap:.75rem;padding-top:1.5rem">
+                    <input asp-for="IsCurrent" type="checkbox" id="current"
+                           style="width:18px;height:18px;accent-color:var(--accent)" />
+                    <label for="current" style="font-size:14px;color:var(--text);cursor:pointer">Poste actuel</label>
+                </div>
+            </div>
+        </div>
+        <div style="margin-top:1.5rem">
+            <button type="submit" class="btn-primary">Enregistrer →</button>
+        </div>
+    </form>
+</div>

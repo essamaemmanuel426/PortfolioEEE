@@ -1,0 +1,461 @@
+﻿@{
+    ViewData["Title"] = "Accueil";
+    var profile = ViewBag.Profile as PortfolioEEE.Models.SiteProfile;
+    var projects = ViewBag.Projects as List<PortfolioEEE.Models.Project> ?? new();
+    var experiences = ViewBag.Experiences as List<PortfolioEEE.Models.Experience> ?? new();
+    var posts = ViewBag.Posts as List<PortfolioEEE.Models.BlogPost> ?? new();
+    ViewData["Description"] = "Portfolio d'Emmanuel Essama Engong — Technicien Supérieur Génie Informatique & Développeur .NET spécialisé en ASP.NET Core,WPF Xaml, C#, Azure et Docker. Disponible pour des missions freelance depuis Yaoundé, Cameroun.";
+    ViewData["OgImage"] = profile?.ProfilePhotoPath ?? "/images/profile/og-image.jpg";
+}
+
+<!-- ===================== HERO ===================== -->
+<section id="hero" class="hero-section">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow"></div>
+
+    <div class="hero-inner">
+        <div class="hero-content">
+            <div class="hero-available">
+                <span class="available-dot"></span>
+                Disponible pour de nouvelles opportunités
+            </div>
+
+            <h1 class="hero-title">
+                <span class="hero-greeting">Bonjour, je suis</span><br>
+                <span class="hero-name">@profile?.FullName?.Split(' ')[0]</span><br>
+                <span class="hero-name accent-text">
+                    @(profile?.FullName?.Contains(' ') == true
+                                        ? string.Join(' ', profile.FullName.Split(' ').Skip(1))
+                                        : "")
+                </span>
+            </h1>
+
+            <p class="hero-desc">@profile?.Bio</p>
+
+            <div class="hero-stack">
+                <span class="tech-tag">C# .NET 8</span>
+                <span class="tech-tag">ASP.NET Core</span>
+                <span class="tech-tag">Azure</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">SQL Server</span>
+                <span class="tech-tag">EF Core</span>
+            </div>
+
+            <div class="hero-btns">
+                <a href="#projects" class="btn-primary">Voir mes projets</a>
+                <a href="#contact" class="btn-outline">Me contacter</a>
+            </div>
+        </div>
+
+        <!-- ZONE PHOTO HERO (modifiable) -->
+        <div class="hero-photo-zone">
+            @if (!string.IsNullOrEmpty(profile?.ProfilePhotoPath))
+            {
+                <img src="@profile.ProfilePhotoPath" alt="@profile.FullName" class="hero-photo" />
+            }
+            else
+            {
+                <div class="hero-photo-placeholder">
+                    <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg>
+                    <span>Votre photo ici</span>
+                    <span class="photo-hint">Admin → Modifier le profil</span>
+                </div>
+            }
+            <div class="hero-photo-ring"></div>
+            <div class="hero-photo-ring ring2"></div>
+        </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="hero-stats-bar">
+        <div class="hero-stat">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">Années d'expérience</span>
+        </div>
+        <div class="hero-stat-sep"></div>
+        <div class="hero-stat">
+            <span class="stat-num">10+</span>
+            <span class="stat-label">Projets livrés</span>
+        </div>
+        <div class="hero-stat-sep"></div>
+        <div class="hero-stat">
+            <span class="stat-num">LICENCE</span>
+            <span class="stat-label">Génie Informatique</span>
+        </div>
+        <div class="hero-stat-sep"></div>
+        <div class="hero-stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Passion .NET</span>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== À PROPOS ===================== -->
+<section id="about" class="section-full">
+    <div class="section-inner">
+        <div class="section-tag">01 — À propos</div>
+        <h2 class="section-title">Qui <span class="dim">suis-je ?</span></h2>
+
+        <div class="about-grid">
+            <!-- ZONE PHOTO À PROPOS (modifiable) -->
+            <div class="about-photo-col">
+                @if (!string.IsNullOrEmpty(profile?.AboutPhotoPath))
+                {
+                    <img src="@profile.AboutPhotoPath" alt="À propos de @profile?.FullName" class="about-photo" />
+                }
+                else
+                {
+                    <div class="about-photo-placeholder photo-placeholder">
+                        <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="2" />
+                            <circle cx="8.5" cy="8.5" r="1.5" />
+                            <polyline points="21 15 16 10 5 21" />
+                        </svg>
+                        <span>Photo "À propos"</span>
+                        <span class="photo-hint">Admin → Modifier le profil</span>
+                    </div>
+                }
+            </div>
+
+            <!-- Texte -->
+            <div class="about-text-col">
+                <p>Je suis <strong>@profile?.FullName</strong>, ingénieur en génie logiciel et bases de données, passionné par le développement d'applications robustes et scalables avec l'écosystème <strong>Microsoft .NET</strong>.</p>
+                <p>Titulaire d'un <strong>BTS et d'une Licence en Génie Informatique</strong>, j'ai développé une expertise solide dans la conception d'APIs RESTful avec ASP.NET Core, la gestion de bases de données SQL Server, et le déploiement d'applications cloud avec Azure et Docker.</p>
+                <p>J'aime concevoir des architectures propres, écrire du code maintenable et relever des défis techniques complexes.</p>
+
+                <div class="about-info-grid">
+                    <div class="about-info-item">
+                        <span class="about-info-label">Formation</span>
+                        <span class="about-info-val">Licence Génie Informatique</span>
+                    </div>
+                    <div class="about-info-item">
+                        <span class="about-info-label">Localisation</span>
+                        <span class="about-info-val">@profile?.Location</span>
+                    </div>
+                    <div class="about-info-item">
+                        <span class="about-info-label">Spécialité</span>
+                        <span class="about-info-val">.NET & Bases de données</span>
+                    </div>
+                    <div class="about-info-item">
+                        <span class="about-info-label">Statut</span>
+                        <span class="about-info-val available-text">● Disponible</span>
+                    </div>
+                </div>
+
+                @if (!string.IsNullOrEmpty(profile?.CvFilePath))
+                {
+                    <a href="@profile.CvFilePath" download class="btn-primary"
+                       style="margin-top:1.5rem;display:inline-block">
+                        Télécharger mon CV
+                    </a>
+                }
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== COMPÉTENCES ===================== -->
+<section id="skills" class="section">
+    <div class="section-tag">02 — Compétences</div>
+    <h2 class="section-title">Stack <span class="dim">technique</span></h2>
+
+    <div class="skills-grid">
+        <div class="skill-card card-dark fade-in">
+            <div class="skill-card-title">Backend</div>
+            @foreach (var s in new[] {
+                        ("C# / .NET 8", 95), ("ASP.NET Core Web API", 93),
+                        ("Entity Framework Core", 88), ("SignalR", 75)
+                        })
+            {
+                <div class="skill-item">
+                    <div class="skill-row">
+                        <span>@s.Item1</span>
+                        <span class="skill-pct">@s.Item2%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:@s.Item2%"></div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <div class="skill-card card-dark fade-in">
+            <div class="skill-card-title">Base de données</div>
+            @foreach (var s in new[] {
+                        ("SQL Server", 92), ("PostgreSQL", 80),
+                        ("Redis", 70), ("MongoDB", 65)
+                        })
+            {
+                <div class="skill-item">
+                    <div class="skill-row">
+                        <span>@s.Item1</span>
+                        <span class="skill-pct">@s.Item2%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:@s.Item2%"></div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <div class="skill-card card-dark fade-in">
+            <div class="skill-card-title">Cloud & DevOps</div>
+            @foreach (var s in new[] {
+                        ("Azure App Service / AKS", 82), ("Docker / Compose", 85),
+                        ("CI/CD GitHub Actions", 75), ("Kubernetes", 60)
+                        })
+            {
+                <div class="skill-item">
+                    <div class="skill-row">
+                        <span>@s.Item1</span>
+                        <span class="skill-pct">@s.Item2%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:@s.Item2%"></div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <div class="skill-card card-dark fade-in">
+            <div class="skill-card-title">Autres compétences</div>
+            <div class="skill-tags">
+                @foreach (var t in new[] {
+                                "Blazor","MAUI","gRPC","REST API","Microservices",
+                                "CQRS","DDD","JWT / OAuth2","xUnit","Git",
+                                "Linux","Réseaux","Cybersécurité","HTML/CSS/JS"
+                                })
+                {
+                    <span class="tech-tag">@t</span>
+                }
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== PROJETS ===================== -->
+<section id="projects" class="section-full">
+    <div class="section-inner">
+        <div class="section-tag">03 — Portfolio</div>
+        <h2 class="section-title">Mes <span class="dim">projets</span></h2>
+
+        @if (projects.Any())
+        {
+            <div class="projects-grid">
+                @foreach (var p in projects)
+                {
+                    <div class="card-dark project-card fade-in">
+                        @if (!string.IsNullOrEmpty(p.ImagePath))
+                        {
+                            <div class="project-img">
+                                <img src="@p.ImagePath" alt="@p.Title" />
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="project-img-placeholder photo-placeholder">
+                                <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                                    <circle cx="8.5" cy="8.5" r="1.5" />
+                                    <polyline points="21 15 16 10 5 21" />
+                                </svg>
+                            </div>
+                        }
+                        <div class="project-body">
+                            <h3 class="project-title">@p.Title</h3>
+                            <p class="project-desc">@p.Description</p>
+                            <div class="project-stack">
+                                @if (!string.IsNullOrEmpty(p.Technologies))
+                                {
+                                    @foreach (var tech in p.Technologies.Split(','))
+                                    {
+                                        <span class="tech-tag">@tech.Trim()</span>
+                                    }
+                                }
+                            </div>
+                            <div class="project-links">
+                                @if (!string.IsNullOrEmpty(p.GitHubUrl))
+                                {
+                                    <a href="@p.GitHubUrl" target="_blank" class="project-link">GitHub →</a>
+                                }
+                                @if (!string.IsNullOrEmpty(p.LiveUrl))
+                                {
+                                    <a href="@p.LiveUrl" target="_blank" class="project-link accent">Live →</a>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="empty-state">
+                <p>Aucun projet à afficher pour l'instant.</p>
+                @if (User.Identity!.IsAuthenticated)
+                {
+                    <a asp-controller="Admin" asp-action="Projects" class="btn-primary">Ajouter des projets</a>
+                }
+            </div>
+        }
+    </div>
+</section>
+
+<!-- ===================== EXPÉRIENCE ===================== -->
+<section id="experience" class="section">
+    <div class="section-tag">04 — Parcours</div>
+    <h2 class="section-title">Mon <span class="dim">expérience</span></h2>
+
+    <div class="timeline">
+        @if (experiences.Any())
+        {
+            @foreach (var e in experiences)
+            {
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot @(e.IsCurrent ? "active" : "")"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 class="timeline-title">@e.Title</h3>
+                            <span class="timeline-date">
+                                @e.StartDate.Year —
+                                @(e.IsCurrent ? "Présent" : e.EndDate?.Year.ToString())
+                            </span>
+                        </div>
+                        <p class="timeline-company">@e.Company · @e.Location</p>
+                        @if (!string.IsNullOrEmpty(e.Description))
+                        {
+                            <p class="timeline-desc">@e.Description</p>
+                        }
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <p class="empty-text">Les expériences seront ajoutées depuis l'espace admin.</p>
+        }
+    </div>
+</section>
+
+<!-- ===================== BLOG ===================== -->
+@if (posts.Any())
+{
+    <section id="blog" class="section-full">
+        <div class="section-inner">
+            <div class="section-tag">05 — Blog</div>
+            <h2 class="section-title">Articles <span class="dim">récents</span></h2>
+
+            <div class="blog-grid">
+                @foreach (var post in posts)
+                {
+                    <a asp-controller="Blog" asp-action="Details" asp-route-id="@post.Id"
+                       class="blog-card card-dark fade-in">
+                        @if (!string.IsNullOrEmpty(post.CoverImagePath))
+                        {
+                            <div class="blog-cover">
+                                <img src="@post.CoverImagePath" alt="@post.Title" />
+                            </div>
+                        }
+                        <div class="blog-body">
+                            <div class="blog-meta">
+                                <span class="blog-date">@post.PublishedAt.ToString("MMM yyyy")</span>
+                                @if (!string.IsNullOrEmpty(post.Category))
+                                {
+                                    <span class="blog-cat">@post.Category</span>
+                                }
+                            </div>
+                            <h3 class="blog-title">@post.Title</h3>
+                            <p class="blog-excerpt">@post.Excerpt</p>
+                        </div>
+                    </a>
+                }
+            </div>
+
+            <div style="text-align:center;margin-top:2.5rem">
+                <a asp-controller="Blog" asp-action="Index" class="btn-outline">Voir tous les articles</a>
+            </div>
+        </div>
+    </section>
+}
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="section">
+    <div class="section-tag">06 — Contact</div>
+    <h2 class="section-title">Travaillons <span class="dim">ensemble</span></h2>
+
+    @if (TempData["ContactSuccess"] != null)
+    {
+        <div class="alert-success">✓ @TempData["ContactSuccess"]</div>
+    }
+    @if (TempData["ContactError"] != null)
+    {
+        <div class="alert-error">✗ @TempData["ContactError"]</div>
+    }
+
+    <div class="contact-grid">
+        <div class="contact-info">
+            <p>Vous avez un projet ambitieux, une mission freelance ou une opportunité ? Je suis disponible et enthousiaste à l'idée d'en discuter.</p>
+            <div class="contact-links">
+                @if (!string.IsNullOrEmpty(profile?.Email))
+                {
+                    <div class="contact-link-item">
+                        <span class="contact-link-icon">✉</span>
+                        <div>
+                            <div class="contact-link-label">EMAIL</div>
+                            <a href="mailto:@profile.Email" class="contact-link-val">@profile.Email</a>
+                        </div>
+                    </div>
+                }
+                @if (!string.IsNullOrEmpty(profile?.LinkedInUrl))
+                {
+                    <div class="contact-link-item">
+                        <span class="contact-link-icon">in</span>
+                        <div>
+                            <div class="contact-link-label">LINKEDIN</div>
+                            <a href="@profile.LinkedInUrl" target="_blank" class="contact-link-val">Voir le profil</a>
+                        </div>
+                    </div>
+                }
+                @if (!string.IsNullOrEmpty(profile?.GitHubUrl))
+                {
+                    <div class="contact-link-item">
+                        <span class="contact-link-icon">⌥</span>
+                        <div>
+                            <div class="contact-link-label">GITHUB</div>
+                            <a href="@profile.GitHubUrl" target="_blank" class="contact-link-val">Voir les repos</a>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <div class="contact-form-wrap card-dark">
+            <form asp-controller="Home" asp-action="Contact" method="post">
+                @Html.AntiForgeryToken()
+                <div class="form-group">
+                    <label class="form-label">NOM COMPLET</label>
+                    <input type="text" name="FullName" class="form-input" placeholder="Votre nom" required />
+                </div>
+                <div class="form-group">
+                    <label class="form-label">EMAIL</label>
+                    <input type="email" name="Email" class="form-input" placeholder="votre@email.com" required />
+                </div>
+                <div class="form-group">
+                    <label class="form-label">SUJET</label>
+                    <input type="text" name="Subject" class="form-input" placeholder="Mission, collaboration..." required />
+                </div>
+                <div class="form-group">
+                    <label class="form-label">MESSAGE</label>
+                    <textarea name="Message" class="form-input form-textarea"
+                              placeholder="Décrivez votre projet..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width:100%">
+                    Envoyer le message →
+                </button>
+            </form>
+        </div>
+    </div>
+</section>

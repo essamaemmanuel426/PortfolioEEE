@@ -1,0 +1,48 @@
+﻿@model List<PortfolioEEE.Models.BlogPost>
+@{
+    ViewData["Title"] = "Blog";
+}
+
+<section class="section" style="padding-top:8rem">
+    <div class="section-tag">Blog</div>
+    <h1 class="section-title">Articles <span class="dim">techniques</span></h1>
+
+    @if (Model.Any())
+    {
+        <div class="blog-grid">
+            @foreach (var post in Model)
+            {
+                <a asp-controller="Blog" asp-action="Details" asp-route-id="@post.Id"
+                   class="blog-card card-dark fade-in">
+                    @if (!string.IsNullOrEmpty(post.CoverImagePath))
+                    {
+                        <div class="blog-cover">
+                            <img src="@post.CoverImagePath" alt="@post.Title" />
+                        </div>
+                    }
+                    <div class="blog-body">
+                        <div class="blog-meta">
+                            <span class="blog-date">@post.PublishedAt.ToString("dd MMM yyyy")</span>
+                            @if (!string.IsNullOrEmpty(post.Category))
+                            {
+                                <span class="blog-cat">@post.Category</span>
+                            }
+                        </div>
+                        <h2 class="blog-title">@post.Title</h2>
+                        <p class="blog-excerpt">@post.Excerpt</p>
+                        <span style="font-size:12px;color:var(--accent);
+                                             font-family:var(--font-mono);margin-top:.75rem;display:block">
+                            Lire l'article →
+                        </span>
+                    </div>
+                </a>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="empty-state">
+            <p>Aucun article publié pour l'instant. Revenez bientôt !</p>
+        </div>
+    }
+</section>
