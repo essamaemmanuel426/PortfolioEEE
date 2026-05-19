@@ -50,7 +50,6 @@ app.MapControllerRoute(
 
 app.MapRazorPages();
 
-// Appliquer les migrations automatiquement au démarrage
 using (var scope = app.Services.CreateScope())
 {
     var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
