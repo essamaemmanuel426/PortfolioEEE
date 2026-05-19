@@ -1571,3 +1571,191 @@ a {
         transform: translateY(-10px);
     }
 }
+
+/* ===== FIX MOBILE CRITIQUE ===== */
+html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+@media (max-width: 768px) {
+
+    /* Fix titre hero qui déborde */
+    .hero-title {
+        font-size: clamp(1.8rem, 8vw, 3rem) !important;
+        letter-spacing: -1px !important;
+        word-break: break-word;
+        overflow-wrap: break-word;
+    }
+
+    .hero-name {
+        font-size: clamp(1.8rem, 8vw, 3rem);
+        white-space: normal;
+        word-break: break-word;
+    }
+
+    .hero-section {
+        padding: 5rem 1.25rem 2rem !important;
+        overflow: hidden;
+    }
+
+    .hero-inner {
+        grid-template-columns: 1fr !important;
+        gap: 2rem;
+    }
+
+    /* Fix badge disponible */
+    .hero-available {
+        font-size: 11px;
+        padding: .4rem .75rem;
+        white-space: normal;
+        max-width: 100%;
+    }
+
+    /* Fix description bio */
+    .hero-desc {
+        font-size: .9rem;
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-break: break-word;
+    }
+
+    /* Fix boutons hero */
+    .hero-btns {
+        flex-direction: column;
+        width: 100%;
+        gap: .75rem;
+    }
+
+    .btn-primary, .btn-outline {
+        width: 100% !important;
+        text-align: center;
+        display: block;
+    }
+
+    /* Fix stats bar */
+    .hero-stats-bar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        padding-top: 1.5rem;
+        margin-top: 1.5rem;
+    }
+
+    .hero-stat-sep {
+        display: none;
+    }
+
+    .stat-num {
+        font-size: 1.6rem;
+    }
+
+    /* Fix textes qui débordent partout */
+    p, h1, h2, h3, span, a {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-break: break-word;
+    }
+
+    /* Fix section titles */
+    .section-title {
+        font-size: 1.7rem !important;
+        letter-spacing: -.5px;
+    }
+
+    /* Fix skills */
+    .skills-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* Fix projets */
+    .projects-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* Fix blog */
+    .blog-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* Fix contact */
+    .contact-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* Fix about */
+    .about-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .about-info-grid {
+        grid-template-columns: 1fr 1fr !important;
+    }
+
+    /* Fix admin */
+    .admin-form-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .admin-stats {
+        grid-template-columns: 1fr 1fr !important;
+    }
+
+    .admin-nav-grid {
+        grid-template-columns: 1fr 1fr !important;
+    }
+
+    /* Fix tableau admin */
+    .admin-table-wrap {
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    /* Fix timeline */
+    .timeline-header {
+        flex-direction: column;
+        gap: .25rem;
+    }
+
+    /* Fix footer */
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Fix hero glow qui cause overflow */
+    .hero-glow {
+        width: 200px;
+        height: 200px;
+        right: -50px;
+    }
+
+    .hero-photo-ring,
+    .ring2 {
+        display: none;
+    }
+
+    /* Fix sections padding */
+    .section {
+        padding: 3.5rem 1.25rem !important;
+    }
+
+    .section-full {
+        padding: 3.5rem 1.25rem !important;
+    }
+
+    /* Fix tech tags */
+    .hero-stack {
+        gap: .4rem;
+    }
+
+    .tech-tag {
+        font-size: 10px;
+        padding: 2px 8px;
+    }
+}
